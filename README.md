@@ -38,7 +38,7 @@
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 
 ### Tools & Platforms
-![Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=flat&logo=arch-linux&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=flat&logo=fedora&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
@@ -50,9 +50,9 @@
 | Project | Description | Stack |
 |---|---|---|
 | [HFIN Event Study](https://github.com/sushanttds-jpg/HfIN_Analysis_Using_Python) | Political event analysis of Nepal hotel stocks — detected +1,140% pump during 2026 political transition using real NEPSE data | Python, Pandas, Matplotlib |
-| [Global Autoimmune Analysis](https://github.com/sushanttds-jpg) | Survival rates across 5 diseases, 7 regions — WHO/CDC/GBD 2021 data | Python, NumPy, Pandas |
-| [Local LLM Pipeline](https://github.com/sushanttds-jpg) | DistilBERT + SmolLM3 running on CPU only, no GPU — Arch Linux | HuggingFace Transformers |
-| [Word Guessing Game](https://github.com/sushanttds-jpg) | Terminal-based Python game | Python |
+| [Global Autoimmune Analysis](https://github.com/sushanttds-jpg/Global-Autoimmune-Disease-Analysis-Dashboard) | Survival rates across 5 diseases, 7 regions — WHO/CDC/GBD 2021 data | Python, NumPy, Pandas |
+| [Local LLM Pipeline](https://github.com/sushanttds-jpg) | DistilBERT + SmolLM3 running on CPU only, no GPU — Fedora | HuggingFace Transformers |
+| [Word Guessing Game](https://github.com/sushanttds-jpg/Letter_Guessing_Game) | Terminal-based Python game | Python |
 
 ---
 
