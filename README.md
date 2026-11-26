@@ -27,7 +27,6 @@
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
 
@@ -35,7 +34,6 @@
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=flat&logo=matplotlib&logoColor=black)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 
 ### Tools & Platforms
 ![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=flat&logo=fedora&logoColor=white)
@@ -51,7 +49,7 @@
 |---|---|---|
 | [HFIN Event Study](https://github.com/sushanttds-jpg/HfIN_Analysis_Using_Python) | Political event analysis of Nepal hotel stocks — detected +1,140% pump during 2026 political transition using real NEPSE data | Python, Pandas, Matplotlib |
 | [Global Autoimmune Analysis](https://github.com/sushanttds-jpg/Global-Autoimmune-Disease-Analysis-Dashboard) | Survival rates across 5 diseases, 7 regions — WHO/CDC/GBD 2021 data | Python, NumPy, Pandas |
-| [Local LLM Pipeline](https://github.com/sushanttds-jpg) | DistilBERT + SmolLM3 running on CPU only, no GPU — Fedora | HuggingFace Transformers |
+| [Nepal Education Literacy Trends Explorer](https://github.com/sushanttds-jpg/Nepal-Education-Literacy-Trends-Explorer) | 40 years of Nepal literacy & school enrollment trends from World Bank data | Python, Pandas, Matplotlib |
 | [Word Guessing Game](https://github.com/sushanttds-jpg/Letter_Guessing_Game) | Terminal-based Python game | Python |
 
 ---
@@ -59,6 +57,8 @@
 ## 🌱 Currently Learning
 
 - 🔥 PyTorch — tensor operations to neural networks
+- 🌲 Scikit-Learn — classical ML models (in progress, no shipped project yet)
+- 🗄️ SQL — querying real datasets (in progress, no shipped project yet)
 - 📊 Advanced Statistics & Probability
 - 🧮 Discrete Mathematics
 - 🌲 Data Structures & Algorithms
