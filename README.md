@@ -49,7 +49,7 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| [HFIN Event Study](https://github.com/sushanttds-jpg/HfIN_Analysis_Using_Python) | Political event analysis of Nepal hotel stocks — detected +1,140% pump during 2026 political transition using real NEPSE data | Python, Pandas, Matplotlib, Scikit-Learn, SQLite |
+| [HFIN Event Study](https://github.com/sushanttds-jpg/HfIN_Analysis_Using_Python) | Political event analysis of Nepal hotel stocks — detected +1,140% pump during 2026 political transition using real NEPSE data; next-day direction models tested (logistic regression vs random forest, tested with CI) — no real signal yet on 106 trading days | Python, Pandas, Matplotlib, Scikit-Learn, SQLite |
 | [Global Autoimmune Analysis](https://github.com/sushanttds-jpg/Global-Autoimmune-Disease-Analysis-Dashboard) | Survival rates across 5 diseases, 7 regions — WHO/CDC/GBD 2021 data | Python, NumPy, Pandas |
 | [Nepal Education Literacy Trends Explorer](https://github.com/sushanttds-jpg/Nepal-Education-Literacy-Trends-Explorer) | 40 years of Nepal literacy & school enrollment trends from World Bank data | Python, Pandas, Matplotlib |
 | [Word Guessing Game](https://github.com/sushanttds-jpg/Letter_Guessing_Game) | Terminal-based Python game | Python |
@@ -68,7 +68,7 @@
 ## 🎯 Goals for 2026
 
 - Complete PyTorch curriculum (Stages 1-8)
-- Build NEPSE ML Price Predictor
+- Build NEPSE ML Price Predictor — baseline shipped (logistic regression vs random forest on HFIN, tested)
 - Maintain consistent GitHub contribution streak
 - Apply for Fusemachines internship
 - Strengthen Erasmus Mundus profile
