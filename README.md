@@ -49,7 +49,7 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| [HFIN Event Study](https://github.com/sushanttds-jpg/HfIN_Analysis_Using_Python) | Political event analysis of Nepal hotel stocks — detected +1,140% pump during 2026 political transition using real NEPSE data; next-day direction models tested (logistic regression vs random forest, tested with CI) and walk-forward evaluated over 45 out-of-sample predictions — now with intraday-range and turnover features added (both models 73.3% vs always-down 77.8%, logistic still missed all 10 up days) — no real signal yet on 106 trading days; data through Nov 6, 2026 (latest close NPR 514.9), Nov 13–27 backfill verified from two sources, merge pending | Python, Pandas, Matplotlib, Scikit-Learn, SQLite |
+| [HFIN Event Study](https://github.com/sushanttds-jpg/HfIN_Analysis_Using_Python) | Political event analysis of Nepal hotel stocks — detected +1,140% pump during 2026 political transition using real NEPSE data; next-day direction models tested (logistic regression vs random forest, tested with CI) and walk-forward evaluated over 45 out-of-sample predictions — now with intraday-range and turnover features added (both models 73.3% vs always-down 77.8%, logistic still missed all 10 up days) and a class-weighted ("balanced") logistic test to catch those up days (caught 4 of 10, 12 false up calls, pooled 60.0% — reweighting alone does not fix it) — no real signal yet on 106 trading days; data through Nov 6, 2026 (latest close NPR 514.9), Nov 13–27 backfill verified from two sources, merge pending | Python, Pandas, Matplotlib, Scikit-Learn, SQLite |
 | [Global Autoimmune Analysis](https://github.com/sushanttds-jpg/Global-Autoimmune-Disease-Analysis-Dashboard) | Survival rates across 5 diseases, 7 regions — WHO/CDC/GBD 2021 data | Python, NumPy, Pandas |
 | [Nepal Education Literacy Trends Explorer](https://github.com/sushanttds-jpg/Nepal-Education-Literacy-Trends-Explorer) | 40 years of Nepal literacy & school enrollment trends from World Bank data | Python, Pandas, Matplotlib |
 | [Word Guessing Game](https://github.com/sushanttds-jpg/Letter_Guessing_Game) | Terminal-based Python game | Python |
@@ -68,7 +68,7 @@
 ## 🎯 Goals for 2026
 
 - Complete PyTorch curriculum (Stages 1-8)
-- Build NEPSE ML Price Predictor — baseline shipped (logistic regression vs random forest on HFIN, tested; walk-forward evaluation + missed-up-day error analysis added; intraday-range and turnover features added — no signal yet on walk-forward)
+- Build NEPSE ML Price Predictor — baseline shipped (logistic regression vs random forest on HFIN, tested; walk-forward evaluation + missed-up-day error analysis added; intraday-range and turnover features added — no signal yet on walk-forward; class-weighted logistic tested to catch the missed up days — caught 4 of 10, 12 false up calls, pooled 60.0%: reweighting alone does not fix it)
 - Maintain consistent GitHub contribution streak
 - Apply for Fusemachines internship
 - Strengthen Erasmus Mundus profile
