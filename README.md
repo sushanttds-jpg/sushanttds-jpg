@@ -1,6 +1,6 @@
 # Hi, I'm Sushant 👋
 
-Data Science student at the **School of Mathematical Sciences, Tribhuvan University** (Kirtipur, Nepal).
+Bachelor of Data Science student at the **School of Mathematical Sciences, Tribhuvan University** (Kirtipur, Nepal).
 I build small projects on real data (Nepal Stock Exchange prices, public health estimates, World Bank indicators) and write down what worked and what didn't.
 
 🎯 Working toward an **Erasmus Mundus Joint Master's (EMJM)**, then AI/ML research.
@@ -9,8 +9,8 @@ I build small projects on real data (Nepal Stock Exchange prices, public health 
 
 ## Projects
 
-**[HFIN: NEPSE event study](https://github.com/sushanttds-jpg/HfIN_Analysis_Using_Python)**
-Hotel Forest Inn's stock rose **+1,140%** around Nepal's 2026 political transition. This repo tracks it with a daily-updated price dataset, return statistics and a SQLite mirror. Next-day direction models (logistic regression, random forest) are walk-forward tested on 119 trading days. None beats the "always down" baseline yet, and the repo says so.
+<!-- HFIN-ROW: keep to one line; updaters replace the line below, never append -->
+**[HFIN: NEPSE event study](https://github.com/sushanttds-jpg/HfIN_Analysis_Using_Python)** · Hotel Forest Inn stock, +1,140% peak rise in Nepal's 2026 political transition; next-day direction models (logistic regression, random forest) walk-forward tested on 119 trading days, none beats the "always down" baseline yet.
 `Python` `Pandas` `Scikit-Learn` `SQLite` `GitHub Actions`
 
 **[Global Autoimmune Disease Analysis](https://github.com/sushanttds-jpg/Global-Autoimmune-Disease-Analysis-Dashboard)**
@@ -48,7 +48,7 @@ Four decades of literacy, school enrollment and gender parity in Nepal from Worl
 
 **Goals for 2026**
 - Finish the PyTorch curriculum (stages 1–8)
-- NEPSE price predictor: baseline shipped and walk-forward tested; no signal yet
+- NEPSE ML price predictor: logistic regression and random forest walk-forward tested on 119 HFIN trading days; none beats the "always down" baseline yet
 - Keep a consistent GitHub streak
 - Apply for the Fusemachines internship
 - Strengthen my Erasmus Mundus application
