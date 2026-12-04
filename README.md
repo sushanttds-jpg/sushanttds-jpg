@@ -46,6 +46,8 @@ Four decades of literacy, school enrollment and gender parity in Nepal from Worl
 
 **Learning:** PyTorch (tensors → neural networks) · statistics & probability · discrete mathematics · data structures & algorithms
 
+**HFIN now:** 119 trading days merged through Dec 2; threshold sweep on the balanced model found no cut-off that beats "always down" while catching an up day; max drawdown 67.2%
+
 **Goals for 2026**
 - Finish the PyTorch curriculum (stages 1–8)
 - NEPSE ML price predictor: logistic regression and random forest walk-forward tested on 119 HFIN trading days; none beats the "always down" baseline yet
