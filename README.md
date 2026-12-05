@@ -18,7 +18,7 @@ Who summits and who dies in the Nepal Himalaya, 1950-2019, from 76,000 climber r
 `R` `tidyverse` `ggplot2` `Quarto`
 
 **[Global Autoimmune Disease Analysis](https://github.com/sushanttds-jpg/Global-Autoimmune-Disease-Analysis-Dashboard)**
-Survival rates and diagnosis delays across 5 autoimmune diseases and 7 regions, based on WHO / CDC / GBD 2021 published estimates.
+Survival rates and diagnosis delays across 5 autoimmune diseases and 7 regions. Global case totals checked against published studies (GBD, Atlas of MS); regional figures are illustrative.
 `Python` `Pandas` `NumPy` `Matplotlib`
 
 **[Nepal Education & Literacy Trends](https://github.com/sushanttds-jpg/Nepal-Education-Literacy-Trends-Explorer)**
