@@ -22,7 +22,7 @@ Survival rates and diagnosis delays across 5 autoimmune diseases and 7 regions. 
 `Python` `Pandas` `NumPy` `Matplotlib`
 
 **[Nepal Education & Literacy Trends](https://github.com/sushanttds-jpg/Nepal-Education-Literacy-Trends-Explorer)**
-Four decades of literacy, school enrollment and gender parity in Nepal from World Bank data, compared with India, Bangladesh and Sri Lanka.
+Literacy, school enrolment and gender parity in Nepal, 1981-2024, from World Bank data. Women's literacy rose from 9% to 59%, girls reached parity in school by 2010, and Nepal still has the third-lowest women's literacy of six South Asian countries.
 `Python` `Pandas` `Matplotlib`
 
 **Smaller ones:** [word guessing game](https://github.com/sushanttds-jpg/Letter_Guessing_Game) · [QR code generator](https://github.com/sushanttds-jpg/qr_code_using_python) · [BDS semester 2 Python practicals](https://github.com/sushanttds-jpg/python_assignment)
