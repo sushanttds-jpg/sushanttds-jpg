@@ -10,7 +10,7 @@ I build small projects on real data (Nepal Stock Exchange prices, Himalayan expe
 ## Projects
 
 <!-- HFIN-ROW: keep to one line; updaters replace the line below, never append -->
-**[HFIN: NEPSE event study](https://github.com/sushanttds-jpg/HfIN_Analysis_Using_Python)** · Hotel Forest Inn stock, +1,140% peak rise in Nepal's 2026 political transition; next-day direction models (logistic regression, random forest) walk-forward tested on 125 trading days, none beats the "always down" baseline yet.
+**[HFIN: NEPSE event study](https://github.com/sushanttds-jpg/HfIN_Analysis_Using_Python)** · Hotel Forest Inn stock, +1,140% peak rise in Nepal's 2026 political transition; next-day direction models (logistic regression, random forest) walk-forward tested on 126 trading days, none beats the "always down" baseline yet.
 `Python` `Pandas` `Scikit-Learn` `SQLite` `GitHub Actions`
 
 **[Himalayan Expeditions Analysis](https://github.com/sushanttds-jpg/Himalayan-Expeditions-Analysis-R)**
@@ -53,11 +53,11 @@ Literacy, school enrolment and gender parity in Nepal, 1981-2024, from World Ban
 
 **Learning:** PyTorch (tensors → neural networks) · statistics & probability · discrete mathematics · data structures & algorithms
 
-**HFIN now:** 125 trading days merged through Dec 10 (latest close 452.10); threshold sweep on the balanced model found no cut-off that beats "always down" while catching an up day; max drawdown 67.9%
+**HFIN now:** 126 trading days merged through Dec 11 (latest close 455.10); threshold sweep on the balanced model found no cut-off that beats "always down" while catching an up day; max drawdown 67.9%
 
 **Goals for 2026**
 - Finish the PyTorch curriculum (stages 1–8)
-- NEPSE ML price predictor: logistic regression and random forest walk-forward tested on 125 HFIN trading days; none beats the "always down" baseline yet
+- NEPSE ML price predictor: logistic regression and random forest walk-forward tested on 126 HFIN trading days; none beats the "always down" baseline yet
 - Keep a consistent GitHub streak
 - Apply for the Fusemachines internship
 - Strengthen my Erasmus Mundus application
