@@ -53,7 +53,7 @@ Literacy, school enrolment and gender parity in Nepal, 1981-2024, from World Ban
 
 **Learning:** PyTorch (tensors → neural networks) · statistics & probability · discrete mathematics · data structures & algorithms
 
-**HFIN now:** 126 trading days merged through Dec 11 (latest close 455.10); threshold sweep on the balanced model found no cut-off that beats "always down" while catching an up day; max drawdown 67.9%
+**HFIN now:** 127 trading days merged through Dec 14 (latest close 449.00); threshold sweep on the balanced model found no cut-off that beats "always down" while catching an up day; max drawdown 67.9%
 
 **Goals for 2026**
 - Finish the PyTorch curriculum (stages 1–8)
