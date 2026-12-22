@@ -10,7 +10,7 @@ I build small projects on real data (Nepal Stock Exchange prices, Himalayan expe
 ## Projects
 
 <!-- HFIN-ROW: keep to one line; updaters replace the line below, never append -->
-**[HFIN: NEPSE event study](https://github.com/sushanttds-jpg/HfIN_Analysis_Using_Python)** · Hotel Forest Inn stock, +1,140% peak rise in Nepal's 2026 political transition; next-day direction models (logistic regression, random forest) walk-forward tested on 126 trading days, none beats the "always down" baseline yet.
+**[HFIN: NEPSE event study](https://github.com/sushanttds-jpg/HfIN_Analysis_Using_Python)** · Hotel Forest Inn stock, which rose 11x in five weeks around Nepal's 2026 political transition, then lost two thirds; next-day direction models (logistic regression, random forest) walk-forward tested on 126 trading days, none beats the "always down" baseline yet.
 `Python` `Pandas` `Scikit-Learn` `SQLite` `GitHub Actions`
 
 **[Himalayan Expeditions Analysis](https://github.com/sushanttds-jpg/Himalayan-Expeditions-Analysis-R)**
